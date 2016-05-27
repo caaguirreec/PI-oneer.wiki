@@ -35,3 +35,42 @@ Add before exit0 the following line:
 
 
 > su pi -c 'node /home/pi/PioneerServer/bin/www  < /dev/null &'
+
+## Static IP configuration 
+
+copy the content of file interfaces into the path
+
+interfaces: 
+
+> # interfaces(5) file used by ifup(8) and ifdown(8)
+
+> # Please note that this file is written to be used with dhcpcd
+> # For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
+
+> # Include files from /etc/network/interfaces.d:
+> source-directory /etc/network/interfaces.d
+
+> auto lo
+> iface lo inet loopback
+
+> iface eth0 inet manual
+
+
+> allow-hotplug wlan0
+> iface wlan0 inet static
+> wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+> address 192.168.3.11
+> netmask 255.255.255.0
+> gateway 192.168.3.254
+> wpa-ssid "VE_RD_L2"
+> wpa-psk "X62489003197A3128MNQ"
+> dns-nameservers 8.8.8.8
+
+
+
+
+/etc/network/interfaces 
+
+Then 
+
+sudo reboot
