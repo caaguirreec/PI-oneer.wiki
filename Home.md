@@ -13,3 +13,7 @@ We use Netbeans as IDE.
 
 The basic physic connection which allows to test is: 
 ![alt tag](https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/gpioconnectionscheme.png)
+
+The advisory led is used to know without an HDMI connection if the application is working and listenning the server orders. If the led is toggling, then the Java Client application is running successfully and ready to go. 
+
+Both, the server and the client are operational automatically with the boot of the raspberry. 
