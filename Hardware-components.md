@@ -38,7 +38,7 @@ Reference: LM2596
 
 ### 12. Two ServoEngines 
 
-Reference: 
+Reference: Tower Pro SG90 Micro 9g
 
 ### 13. Pi Camera 5megapixels
 
