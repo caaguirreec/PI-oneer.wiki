@@ -33,5 +33,5 @@ Reference: G21P6PP1
 
 ### 11. Voltage regulator 
 
-Reference: 
+Reference: LM2596
 
