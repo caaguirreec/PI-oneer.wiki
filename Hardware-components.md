@@ -31,3 +31,7 @@ Reference: G21P6PP1
 
 ### 10. advisory Led (with 220 ohm resistor)
 
+### 11. Voltage regulator 
+
+Reference: 
+
