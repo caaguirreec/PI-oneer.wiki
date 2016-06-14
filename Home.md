@@ -1,9 +1,9 @@
 #Welcome to the PI-oneer wiki!
 
 #Tools
-The project is designed to monitoring a beautiful and autonomous robot-car employing a raspberry pi2 and raspberry pi3 as  brain. The architecture is based in a server-client basis and a REST transference using wifi network.Both server and client are located in the raspberry, given the lovely capabilities of that SBC.  
+The project is designed to explore and monitor spaces with a beautiful and autonomous robot-car employing a raspberry pi2 and raspberry pi3 as brain. The architecture is based on a server-client basis and a REST transference using wifi network. Both server and client are located in the raspberry, given the lovely capabilities of that SBC.  
 ##Server 
-Javascript and NodeJS as server is the choice of us, as developers, just because it looked as fun, and indeed, it is!. Also, it is fast, efficient and easy to develop in. We use WebStorm as IDE.  
+Javascript and NodeJS as server is the choice of us, as developers, just because it looked fun, and indeed, it is!. Also, it is fast, efficient and easy to develop in. We use WebStorm as IDE.  
 
 ![alt tag](https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/structure.png)
 
