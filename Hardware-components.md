@@ -46,7 +46,7 @@ Reference: Tower Pro SG90 Micro 9g
 ### 13. Pi Camera 5megapixels
 
 Reference: 
-
+![alt tag](https://raw.githubusercontent.com/caaguirreec/PI-oneer/master/gitimages/camera3dmodel.PNG)
 ## 3D Model Pioneer
 
 ![alt tag](https://raw.githubusercontent.com/caaguirreec/PI-oneer/master/gitimages/Pioneer%203dmodel1.PNG)
