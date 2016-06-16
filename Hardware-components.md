@@ -26,7 +26,7 @@ Reference: 7.4v 2500 mA two celds.
 
 ### 7. Wifi dongle (only for Rpi2) 
 
-### 8. plastic printed Chasis 
+### 8. Plastic printed Chasis 
 
 ### 9. Crazy wheel (third support wheel)
 
