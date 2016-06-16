@@ -1,8 +1,7 @@
 #Welcome to the PI-oneer wiki!
 This project is designed to explore and monitor spaces with a beautiful and autonomous robot-car employing a Raspberry PI as brain. The architecture is based on a User-Server-Client relationship which comunicate using REST services and Pipes through a wifi network. Initially, server and client are located in the raspberry, however, the server can be easily moved to a more powerfull machine when the computational cost of the autonomous thinking increases.
 
-<img src="https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/architecture2.png" width="48">
-![alt tag](https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/architecture2.png)
+<img src="https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/architecture2.png" width="150">
 
 #Server 
 Javascript and NodeJS as server is the choice of us, as developers, just because it looked fun, and indeed it is!. Also, it is fast, efficient and easy to develop in. We use WebStorm as IDE.  
