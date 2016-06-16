@@ -1,6 +1,5 @@
 #Welcome to the PI-oneer wiki!
-This project is designed to explore and monitor spaces with a beautiful and autonomous robot-car called PI-oneer. The main goal is to control the PI-oneer through internet while it returns data acquired from it's environment using a wide set of sensors. Moreover, the PI-oneer must have the capability to self explore the environment around it using machine learning algorithms.
-To this, the PI-oneer is equiped with a Raspberry PI as it's brain and it has two engines to control the navigation. As for the sensors, it holds a HD camera, Microphone and Ultrasound sensors, among others. The system architecture is based on a User-Server-Client relationship, which comunicate using REST services and Pipes through a wifi network. 
+The system architecture is based on a User-Server-Client relationship, which comunicate using REST services and Pipes through a wifi network. 
 
 <p align="center">
 <img src="https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/architecture2.png" width="500">
