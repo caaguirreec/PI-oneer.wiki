@@ -13,7 +13,7 @@ Reference: L298N-PCB
 Reference: HC-SR04
 
 ### 4. Two engines 5v to 9v with wheels and gearbox. 
-![alt tag](https://raw.githubusercontent.com/caaguirreec/PI-oneer/master/gitimages/User%20Library-SG90-1.PNG)
+
 Reference: Engine TGP01D-A130-12215-48 and wheel WHL-Y01
 
 ### 5. Ribbon cables (12units)
@@ -41,7 +41,7 @@ Reference: LM2596
 ### 12. Two ServoEngines 
 
 Reference: Tower Pro SG90 Micro 9g
-
+![alt tag](https://raw.githubusercontent.com/caaguirreec/PI-oneer/master/gitimages/User%20Library-SG90-1.PNG)
 ### 13. Pi Camera 5megapixels
 
 Reference: 
