@@ -72,11 +72,11 @@ sudo reboot
 ----------NETCAT AND MPLAYER--------------
 
 
-COMPUTER:
-[netcat executable file path] -L -p [port number to communicate on] | [mplayer executable path] -vo direct3d -fps 24 -cache 512 -
-"C:\Users\Cesar\Downloads\nc.exe" -L -p 2222 | "C:\Users\Cesar\Downloads\MPlayer-x86_64-r37853+g6d7f566\mplayer.exe" -vo direct3d -fps 24 -cache 512 -
+>COMPUTER:
+>[netcat executable file path] -L -p [port number to communicate on] | [mplayer executable path] -vo direct3d -fps 24 -cache 512 -
+>"C:\Users\Cesar\Downloads\nc.exe" -L -p 2222 | "C:\Users\Cesar\Downloads\MPlayer-x86_64-r37853+g6d7f566\mplayer.exe" -vo direct3d -fps 24 -cache 512 -
 RASPBERRY:
 
-/opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> 2222
+>/opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> 2222
 
-<netcat executable file path> -L -p <port number to comunicate on> | <mpalyer executable file path> -fps 40 -cache 2048 -
+><netcat executable file path> -L -p <port number to comunicate on> | <mpalyer executable file path> -fps 40 -cache 2048 -
