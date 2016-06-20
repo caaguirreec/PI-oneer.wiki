@@ -20,7 +20,7 @@ The Server is the component in charge of the interaction between the User and th
   
 For the programming language, Javascript and NodeJS are our choices, just because it looked fun, and indeed it is!. Also, it is fast, efficient and easy to develop in. We use WebStorm as IDE.  
 
-Initially, Server and Client are located in the Raspberry, however, the Server can be easily moved to a more powerfull machine when the computational cost of the autonomous thinking increases.
+Initially, the Server is located in the Raspberry, however, it can be easily moved to a more powerfull machine when the computational cost of the autonomous thinking increases.
 
 #Client
 For this section, Java is employed. The client listens the server through an active REST service and according to changes in it, controls the Pinout and the USB ports of the raspberry to manage the active devices (engines, servos, etc.), allowing a remote control of the PI-oneer through a web page. (Stage 1)
