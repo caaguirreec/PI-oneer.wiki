@@ -23,8 +23,9 @@ For the programming language, Javascript and NodeJS are our choices, just becaus
 Initially, the Server is located in the Raspberry, however, it can be easily moved to a more powerfull machine when the computational cost of the autonomous thinking increases.
 
 #Client
-For this section, Java is employed. The client listens the server through an active REST service and according to changes in it, controls the Pinout and the USB ports of the raspberry to manage the active devices (engines, servos, etc.), allowing a remote control of the PI-oneer through a web page. (Stage 1)
-We use Netbeans as IDE.  
+The client corresponds to the component inside the PI-oneer's brain, the Raspberry. It controls the Pinout and the USB ports of the Raspberry to manage the active devices (engines, servos, etc.) according the REST services published by the Server. It also records all the information from the sensors and publish a REST service to the server with it. Additionally, it creates pipes to send the video and audio information to the server.
+
+For this section, Java is employed and Netbeans as IDE.  
 
 The navigation of the PI-oneer is performed by two engines connected to two H-bridges respectively and a free roller wheel. The physic connection to control the two H-bridges from the raspberry pinout is as follows: 
 ![alt tag](https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/gpioconnectionscheme.png)
