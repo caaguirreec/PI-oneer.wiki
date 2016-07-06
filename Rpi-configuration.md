@@ -34,7 +34,7 @@ sudo nano /etc/rc.local
 Add before exit0 the following line: 
 
 
-> su pi -c 'node /home/pi/PioneerServer/bin/www  < /dev/null &'
+> su pi -c 'node /home/pi/Pioneer/PioneerServer/bin/www  < /dev/null &'
 
 ## Static IP configuration 
 
