@@ -14,10 +14,10 @@ We name as User the person who controls the PI-oneer through a web-site or a mob
 The Server is the component in charge of the interaction between the User and the Client. Being the last the program in the Raspberry-PI (further explained). The server has the following funtionalities:
 
 * Hosts the website holding the navigation buttons and the video canvas. 
-* Posts the corresponding REST service to the client when the User presses a navigation button or sends a command. 
-* Receives through a REST service the information from the sensors and displays it in the website. 
-* Receives through pipes the video captured by the HD camera and the audio captured by the microphone installed in the PI-oneer and reproduces such information in the website. 
-* Sends the audio recorded by the User to the Client through a pipe.
+* Posts the corresponding REST service to the client when the User presses a navigation button or sends a command (Link (3)). 
+* Receives through a REST service the information from the sensors and displays it in the website (Link (4)). 
+* Receives through pipes the video captured by the HD camera and the audio captured by the microphone installed in the PI-oneer and reproduces such information in the website (Link (5)). 
+* Sends the audio recorded by the User to the Client through a pipe (Link (6)).
 * Processes the information of the sensors, the HD camera and the microphone and using machine learning algorithms takes decisions to self explore it's environment. 
   
 For the programming language, Javascript and NodeJS are our choices, just because it looked fun, and indeed it is!. Also, it is fast, efficient and easy to develop in. We use WebStorm as IDE.  
