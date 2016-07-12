@@ -8,10 +8,10 @@ The system architecture is based on a User-Server-Client relationship, which com
 </p>
 
 ##User
-We name as User the person who controls the PI-oneer through a web-site or a mobile app. The User controls the two engines  of the PI-oneer by pressing navigation buttons. Besides, he sees in real time the sensors information and can control two servo-motors, which are attached to the camera, to have different view perspectives.
+We name as User the person who controls the PI-oneer through a web-site or a mobile app. The User controls the two engines  of the PI-oneer by pressing navigation buttons sent by TCP to the server (Link (1) in the figure). Besides, it recieves by TCP (Link(2)) in real time the sensors information and can send control commands to two servo-motors (Link (1)), which are attached to the camera, to have different view perspectives.
 
 ##Server 
-The Server is the component in charge of the interaction between the User and the Client, which is the program in the Raspberry-PI (further explained). The server has the following funtionalities:
+The Server is the component in charge of the interaction between the User and the Client. Being the last the program in the Raspberry-PI (further explained). The server has the following funtionalities:
 
 * Hosts the website holding the navigation buttons and the video canvas. 
 * Posts the corresponding REST service to the client when the User presses a navigation button or sends a command. 
