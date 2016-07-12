@@ -1,14 +1,16 @@
 #Welcome to the PI-oneer wiki!
+
+#System architecture
 The system architecture is based on a User-Server-Client relationship, which comunicate using REST services and Pipes through a wifi network. 
 
 <p align="center">
 <img src="https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/architecture2.png" width="500">
 </p>
 
-#User
+##User
 We name as User the person who controls the PI-oneer through a web-site or a mobile app. The User controls the two engines  of the PI-oneer by pressing navigation buttons. Besides, he sees in real time the sensors information and can control two servo-motors, which are attached to the camera, to have different view perspectives.
 
-#Server 
+##Server 
 The Server is the component in charge of the interaction between the User and the Client, which is the program in the Raspberry-PI (further explained). The server has the following funtionalities:
 
 * Hosts the website holding the navigation buttons and the video canvas. 
@@ -22,10 +24,12 @@ For the programming language, Javascript and NodeJS are our choices, just becaus
 
 Initially, the Server is located in the Raspberry, however, it can be easily moved to a more powerfull machine when the computational cost of the autonomous thinking increases.
 
-#Client
+##Client
 The client corresponds to the component inside the PI-oneer's brain, the Raspberry. It controls the Pinout and the USB ports of the Raspberry to manage the active devices (engines, servos, etc.) according the REST services published by the Server. It also records all the information from the sensors and publish a REST service to the server with it. Additionally, it creates pipes to send the video and audio information to the server.
 
 For this section, Java is employed and Netbeans as IDE.  
+
+#Devices
 
 The navigation of the PI-oneer is performed by two engines connected to two H-bridges respectively and a free roller wheel. The physic connection to control the two H-bridges from the raspberry pinout is as follows: 
 ![alt tag](https://github.com/caaguirreec/PI-oneer/blob/master/gitimages/gpioconnectionscheme.png)
