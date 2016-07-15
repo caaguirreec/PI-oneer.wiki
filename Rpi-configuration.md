@@ -74,7 +74,7 @@ sudo reboot
 
 RASPBERRY:
 
-    >/opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> 2222
+    >/opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> <port number to comunicate to>
 
 COMPUTER:
 
