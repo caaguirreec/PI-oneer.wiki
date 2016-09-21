@@ -67,6 +67,14 @@ Then
 
 sudo reboot
 
+## Servoblaster for PWM of servoengines(camera movement)
+
+The raspberry pi by default only has 1 pwm by hardware. In order to use with precision the servoengines (without shakes), it is required to employ at least 2 pwm pins. A library called servoblaster is used for this purpose. Once downloaded, it is required to go to the path and then type: 
+
+> sudo ./servod --p1pins=7,11,0,0,0,0 --invert --min=50 --max=250
+
+The pinout used for servoEngines are then pin 7 for servoEngine 1 and pin 11 for servoEngine 2. The pwm are inverted by design. 
+This command is required in order to move the camera. It is needed to be used before the java program runs. 
 
 ## Camera Streaming
 
