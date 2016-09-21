@@ -82,8 +82,8 @@ This command is required in order to move the camera. It is needed to be used be
 
 RASPBERRY:
 
-    >/opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> <port number to comunicate to>
+    > /opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> <port number to comunicate to>
 
 COMPUTER:
 
-    ><netcat executable file path> -L -p <port number to comunicate on> | <mpalyer executable file path> -fps 40 -cache 2048 -
+    > <netcat executable file path> -L -p <port number to comunicate on> | <mpalyer executable file path> -vo direct3d -vf-add flip -fps 24 -cache 2048 -
