@@ -75,6 +75,13 @@ The raspberry pi by default only has 1 pwm by hardware. In order to use with pre
 
 The pinout used for servoEngines are then pin 7 for servoEngine 1 and pin 11 for servoEngine 2. The pwm are inverted by design. 
 This command is required in order to move the camera. It is needed to be used before the java program runs. 
+In order to automatize the process, the file rc.local is updated to include the servoblaster implementation
+
+
+sudo nano /etc/rc.local
+
+Add before exit0 the following line: 
+> su pi -c 'sudo /home/pi/Pioneer/ServoBlaster/user/servod --p1pins=7,11,0,0,0,0 --invert --min=50 --max=250 &'
 
 ## Camera Streaming
 
