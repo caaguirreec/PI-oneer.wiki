@@ -89,7 +89,7 @@ Add before exit0 the following line:
 
 RASPBERRY:
 
-    > /opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o - | nc <IP-OF-THE-COMPUTER> <port number to comunicate to>
+    > /opt/vc/bin/raspivid -t 0 -w 300 -h 300 -hf -fps 20 -o -n - | nc <IP-OF-THE-COMPUTER> <port number to comunicate to>
 
 COMPUTER:
 
